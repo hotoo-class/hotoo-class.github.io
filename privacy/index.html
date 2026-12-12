@@ -11,8 +11,23 @@
 <h2>2. 정보의 이용과 보관</h2>
 <p>로그인 토큰은 운영자 컴퓨터에만 보관되며 제3자에게 제공하지 않습니다. YouTube API로 받은 데이터는 운영자 채널 관리 목적으로만 씁니다.</p>
 <h2>3. Google API 서비스 사용자 데이터 정책</h2>
-<p>'호투 업로더'가 Google API에서 받은 정보의 사용은 Limited Use 요구 사항을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다.</p>
+<p>'호투 업로더'가 Google API에서 받은 정보의 사용은 Limited Use 요구 사항을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy" data-track='outbound'>Google API 서비스 사용자 데이터 정책</a>을 따릅니다.</p>
 <h2>4. 문의</h2>
 <p>hotoo.class@gmail.com</p>
-<p><a href="/">← 기록 사이트로</a></p>
-</main></body></html>
+<p><a href="/" data-track="nav_home">← 기록 사이트로</a></p>
+</main><script>function hotooGroup(q,r,me){var s='',h='';try{s=(new URLSearchParams(q).get('utm_source')||'').toLowerCase()}catch(e){}
+try{h=r?new URL(r).hostname.toLowerCase():''}catch(e){}
+function on(x,d){return x===d||x.slice(-d.length-1)==='.'+d}
+function kind(x,u){var ai=['chatgpt.com','chat.openai.com','perplexity.ai','gemini.google.com','copilot.microsoft.com','claude.ai'];
+if(ai.some(function(d){return on(x,d)})||(u&&/^(chatgpt|openai|perplexity|gemini|copilot|claude)$/.test(x)))return 'ai';
+if(on(x,'youtube.com')||on(x,'youtu.be')||/(^|\.)youtube$/.test(x))return 'youtube';
+if(/(^|\.)google\.[a-z.]+$/.test(x)||on(x,'naver.com')||on(x,'daum.net')||on(x,'bing.com')||(u&&/^(google|naver|daum|bing)$/.test(x)))return 'search';
+return 'other'}
+if(s)return kind(s,1);if(h&&h!==me)return kind(h,0);return h?'':'direct'}
+(function(){var T=window.hotooTrack;if(typeof T!=='function')return;
+var g=hotooGroup(location.search,document.referrer,location.hostname);
+try{if(g)sessionStorage.setItem('hotoo_sg',g);else g=sessionStorage.getItem('hotoo_sg')||'direct'}catch(e){g=g||'direct'}
+T('site_visit',{source_group:g,page_location:location.href});
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('[data-track]');if(!a)return;
+var v=a.getAttribute('data-v');T('track_click',{track_name:a.getAttribute('data-track'),link_url:a.href||(v?'https://youtu.be/'+v:''),
+page_location:location.href,source_group:g})},true)})()</script></body></html>
